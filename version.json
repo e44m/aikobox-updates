@@ -2,7 +2,7 @@
   "latestVersionName": "2.0",
   "latestVersionCode": 2,
   "forceUpdate": false,
-  "apkUrl": "https://github.com/e44m/aikobox-updates/releases/download/v2.0/app-debug.apk",
-  "releaseNotesAr": "تحديث واجهة الحلقات والمواسم، إصلاح زر الفلتر، وإضافة فحص التحديثات التلقائي.",
-  "releaseNotesEn": "Updated seasons & episodes UI, fixed filter button, and added auto-update checker."
+  "apkUrl": "https://github.com/e44m/aikobox-updates/releases/download/v2.0/AikoBox-v2.0-debug.apk",
+  "releaseNotesAr": "• إضافة ترجمة الحلقات والمواسم • إصلاح أزرار الفلتر وإضافة فحص التحديثات التلقائي.",
+  "releaseNotesEn": "• Added seasons & episodes UI, fixed filter button, and added auto-update checker."
 }
