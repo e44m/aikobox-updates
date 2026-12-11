@@ -1,6 +1,6 @@
 {
-  "latestVersionName": "2.01",
-  "latestVersionCode": 3,
+  "latestVersionName": "2.02",
+  "latestVersionCode": 4,
   "forceUpdate": false,
   "apkUrl": "https://github.com/e44m/aikobox-updates/releases/download/v2.01/AikoBox-v2.01.apk",
   "releaseNotesAr": "• حفظ مواضع التشغيل واستئناف الحلقات تلقائياً بعد إغلاق التطبيق أو إعادة تشغيل الهاتف • تحسين استقرار الواجهة وسرعة الاستجابة والتنقل وضبط حجم النسخة غير المضغوطة (2.01).",
