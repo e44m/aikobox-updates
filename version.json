@@ -1,8 +1,8 @@
 {
-  "latestVersionName": "2.0",
-  "latestVersionCode": 2,
+  "latestVersionName": "2.01",
+  "latestVersionCode": 3,
   "forceUpdate": false,
-  "apkUrl": "https://github.com/e44m/aikobox-updates/releases/download/v2.0/AikoBox-v2.0-debug.apk",
-  "releaseNotesAr": "• إضافة ترجمة الحلقات والمواسم • إصلاح أزرار الفلتر وإضافة فحص التحديثات التلقائي.",
-  "releaseNotesEn": "• Added seasons & episodes UI, fixed filter button, and added auto-update checker."
+  "apkUrl": "https://github.com/e44m/aikobox-updates/releases/download/v2.01/AikoBox-v2.01.apk",
+  "releaseNotesAr": "• حفظ مواضع التشغيل واستئناف الحلقات تلقائياً بعد إغلاق التطبيق أو إعادة تشغيل الهاتف • تحسين استقرار الواجهة وسرعة الاستجابة والتنقل وضبط حجم النسخة غير المضغوطة (2.01).",
+  "releaseNotesEn": "• Fixed playback position persistence and episode resume states across app closures and device reboots, improved UI responsiveness, and kept uncompressed package build (2.01)."
 }
