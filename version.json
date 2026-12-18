@@ -1,8 +1,8 @@
 {
-  "latestVersionName": "2.01",
-  "latestVersionCode": 3,
+  "latestVersionName": "2.02",
+  "latestVersionCode": 4,
   "forceUpdate": false,
-  "apkUrl": "https://github.com/e44m/aikobox-updates/releases/download/v2.01/AikoBox-v2.01.apk",
-  "releaseNotesAr": "• حفظ مواضع التشغيل واستئناف الحلقات تلقائياً بعد إغلاق التطبيق أو إعادة تشغيل الهاتف • تحسين استقرار الواجهة وسرعة الاستجابة والتنقل وضبط حجم النسخة غير المضغوطة (2.01).",
-  "releaseNotesEn": "• Fixed playback position persistence and episode resume states across app closures and device reboots, improved UI responsiveness, and kept uncompressed package build (2.01)."
+  "apkUrl": "https://github.com/e44m/aikobox-updates/releases/download/v2.02/AikoBox-v2.02.apk",
+  "releaseNotesAr": "• إضافة خيار المشاهدة الجماعية والرسائل والتفاعلات مع الأصدقاء. • تحسين أداء التطبيق. • إصلاح مشكلة أسماء الحلقات والمواسم. • تغيير أزرار المشغل.",
+  "releaseNotesEn": "• Added Watch Together feature with messages and reactions with friends. • App performance improvements. • Fixed episode and season naming issues. • Updated player buttons."
 }
