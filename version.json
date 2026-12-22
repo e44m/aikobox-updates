@@ -1,8 +1,8 @@
 {
-  "latestVersionName": "2.03",
-  "latestVersionCode": 5,
+  "latestVersionName": "2.04",
+  "latestVersionCode":6,
   "forceUpdate": false,
-  "apkUrl": "https://github.com/e44m/aikobox-updates/releases/download/v2.03/AikoBox-v2.03.apk",
-  "releaseNotesAr": "",
-  "releaseNotesEn": ""
+  "apkUrl": "https://www.mediafire.com/file/6d6laizjpjp6ln2/AikoBox-v2.04.apk/file",
+  "releaseNotesAr": "⚠️ تحذير مهم: يرجى حذف النسخة القديمة من جهازك أولاً قبل تثبيت الإصدار الجديد (حتى لا تظهر رسالة App not installed).\n\n✨ الجديد في الإصدار 2.04:\n• تم إضافة القنوات الرياضية والقنوات العامة.\n• إضافات جديدة: سينما بوكس، سي (Cee)، وسينمانا شبكتي.\n• تحسينات عامة وإصلاح بعض المشاكل.\n\n📢 تليجرام:\nhttps://t.me/MrAiko1/7\n\n📥 ميديا فاير:\nhttps://www.mediafire.com/file/6d6laizjpjp6ln2/AikoBox-v2.04.apk/file",
+  "releaseNotesEn": "Important: Please uninstall the old version before installing v2.04 to avoid 'App not installed'.\n\nWhat's new in 2.04:\n• Added sports and general TV channels.\n• New sources: CinemaBox, Cee, and Cinemana Shabakaty.\n• General improvements and bug fixes.\n\nTelegram:\nhttps://t.me/MrAiko1/7\n\nMediaFire:\nhttps://www.mediafire.com/file/6d6laizjpjp6ln2/AikoBox-v2.04.apk/file"
 }
