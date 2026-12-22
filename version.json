@@ -1,8 +1,8 @@
 {
-  "latestVersionName": "2.03",
-  "latestVersionCode": 5,
-  "forceUpdate": false,
-  "apkUrl": "https://github.com/e44m/aikobox-updates/releases/download/v2.03/AikoBox-v2.03.apk",
-  "releaseNotesAr": "• ترجمة وتوحيد كامل للتطبيق والأقسام والتصنيفات حسب اللغة المختارة (العربية، الإنجليزية، والكردية).\n• تطوير مشغل الفيديو بنظام تحميل مسبق ذكي شبيه بيوتيوب (3 دقائق للأمام ودقيقة للخلف في الذاكرة المؤقتة RAM فقط بدون تخزين ملفات على الجهاز).\n• إضافة شريط تحميل أبيض ناعم يوضح الجزء المحمّل مسبقاً خلف شريط التقدم البنفسجي.\n• إصلاح الفراغ الأسود فوق البانر الرئيسي في الصفحة الرئيسية.",
-  "releaseNotesEn": "• Complete and unified localization for all app sections and genres based on the selected language (Arabic, English, and Kurdish).\n• Upgraded video player with YouTube-like pre-buffering (3 minutes forward, 1 minute back in RAM only with zero disk cache).\n• Added a smooth white pre-buffer progress bar behind the purple seek indicator.\n• Fixed the black spacing gap above the cinematic hero banner on the home screen."
+  "latestVersionName": "2.04",
+  "latestVersionCode": 6,
+  "forceUpdate": true,
+  "apkUrl": "https://github.com/e44m/aikobox-updates/releases/download/v2.04/AikoBox-v2.04.apk",
+  "releaseNotesAr": "• تم إضافة القنوات الرياضية والقنوات العامة.\n• إضافات جديدة: سينما بوكس، سي (Cee)، وسينمانا شبكتي.\n• تحسينات عامة وإصلاح بعض المشاكل لثبات وسلاسة أفضل.",
+  "releaseNotesEn": "• Added sports channels and general TV channels.\n• New sources added: CinemaBox, Cee, and Cinemana Shabakaty.\n• General improvements and bug fixes for better stability and smoothness."
 }
