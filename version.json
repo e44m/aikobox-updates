@@ -1,8 +1,8 @@
 {
-  "latestVersionName": "2.04",
-  "latestVersionCode": 6,
-  "forceUpdate": false,
-  "apkUrl": "https://www.mediafire.com/file/6d6laizjpjp6ln2/AikoBox-v2.04.apk/file",
-  "releaseNotesAr": "📢 قناة التليجرام: @MrAiko1\n\n⚠️ هام جداً: لا تضغط (تحديث الآن)!\nاحذف النسخة القديمة من جهازك أولاً، ثم حمّل التحديث الجديد (2.04) من قناتنا على تليجرام أو رابط ميديا فاير:\n\n🔗 رابط مباشر (تليجرام):\nhttps://t.me/MrAiko1/7\n\n📥 ميديا فاير:\nhttps://www.mediafire.com/file/6d6laizjpjp6ln2/AikoBox-v2.04.apk/file\n\n✨ الجديد في الإصدار 2.04:\n• تم إضافة القنوات الرياضية والقنوات العامة.\n• إضافات جديدة: سينما بوكس، سي (Cee)، وسينمانا شبكتي.\n• تحسينات عامة وإصلاح بعض المشاكل.",
-  "releaseNotesEn": "Telegram Channel: @MrAiko1\n\nImportant: Do NOT tap Update Now! Uninstall the old version first, then download v2.04 from Telegram or MediaFire:\n\nTelegram: https://t.me/MrAiko1/7\nMediaFire: https://www.mediafire.com/file/6d6laizjpjp6ln2/AikoBox-v2.04.apk/file"
+  "latestVersionName": "2.05",
+  "latestVersionCode": 7,
+  "forceUpdate": true,
+  "apkUrl": "https://github.com/e44m/aikobox-updates/releases/download/v2.05/AikoBox-v2.05.apk",
+  "releaseNotesAr": "📢 قناة التليجرام: @MrAiko1\n\n✨ الجديد في تحديث AikoBox v2.05:\n• تحسين تصميم الواجهة بالكامل لتجربة مشاهدة أجمل وأكثر تناسقاً مثل Netflix على جميع الهواتف والأجهزة اللوحية.\n• إزالة الفراغ الأسود أعلى الشاشة في الأجهزة الحديثة.\n• تحسين عرض البوسترات بنسبة أبعاد مثالية (2:3) وإصلاح مشكلة ظهور الصورة المزدوجة في صف Spotlight.\n• جعل عدد الأعمدة وعرض البطاقات متجاوباً تلقائياً مع حجم كل شاشة.\n• إصلاحات عامة في الأداء وسلاسة التصفح.\n\n✅ يمكنك التحديث مباشرة فوق النسخة السابقة بدون حذف البيانات.",
+  "releaseNotesEn": "📢 Telegram Channel: @MrAiko1\n\n✨ What's new in AikoBox v2.05:\n• Improved Netflix-style UI across all phones and tablets.\n• Fixed the black gap at the top of the screen on modern devices.\n• Refined poster aspect ratio (2:3) and fixed double-image rendering in the Spotlight row.\n• Dynamic responsive grid columns and row card widths for all screen sizes.\n• General performance and browsing smoothness improvements.\n\n✅ You can update directly over the previous version without losing data."
 }
